@@ -11,5 +11,5 @@ name, ingredients, preparation, time, cost, difficulty, image, author, aimer and
 **What needs to be done (by order of priority):**
 - A filtering functionality for the list activity, not by recipe name, rather by "liked", difficulty level (difficulty is on a 1 to 5 scale), time (to cook) and cost.
 - An add Recipe functionality (to the local DB of course), a good way to do that is with a FloatingActionButton in the list activity.
-- Strings-fr and strings-en, string-ar.
+- Strings-fr, strings-en and string-ar.
 - For UI enhancement, I'm open for suggestions.
